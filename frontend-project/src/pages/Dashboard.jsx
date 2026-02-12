@@ -151,10 +151,10 @@ const Dashboard = () => {
 
                 {/* Quick Actions / System Info */}
                 <div className="lg:col-span-1">
-                    <div className="card bg-emerald-900 border-none text-white h-full relative overflow-hidden">
+                    <div className="card bg-emerald-1000 border-none text-green h-full relative overflow-hidden">
                         <div className="relative z-10">
                             <h2 className="text-xl font-bold mb-4">Quick Actions</h2>
-                            <div className="space-y-3">
+                            <div className="space-y-3 border-t border-slate-200 pt-4">
                                 <QuickActionLink to="/cars" label="Register New Car" />
                                 <QuickActionLink to="/services" label="Record New Wash" />
                                 <QuickActionLink to="/payments" label="Collect Payment" />

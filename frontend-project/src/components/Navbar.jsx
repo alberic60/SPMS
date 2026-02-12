@@ -23,6 +23,10 @@ const Navbar = () => {
     const handleLogout = () => {
         logout();
         navigate('/login');
+ 
+    localStorage.removeItem('token');
+    localStorage.removeItem('user');
+
     };
 
     if (!user) return null;
@@ -67,8 +71,7 @@ const Navbar = () => {
                         <button
                             onClick={handleLogout}
                             className="bg-emerald-800 hover:bg-emerald-700 p-2.5 rounded-xl transition-all hover:scale-105 active:scale-95 text-emerald-100"
-                            title="Logout"
-                        >
+                            title="Logout">
                             <LogOut size={20} />
                         </button>
                     </div>
